@@ -47,4 +47,3 @@ When the screen displays `TASK COMPLETED`, the scraping process is finished.
 1. **Network Dependence:** Scraping speed heavily relies on your internet connection to these international servers.
 2. **Anti-Bot Protections (MarineLink):** Modern websites (especially MarineLink) use aggressive Web Application Firewalls (like Cloudflare). If the console reports that MarineLink failed or skipped a month, it is likely due to these security blocks. It is recommended to rely on the first 3 sources for maximum stability.
 3. **Safe Exit:** You can type `0` at any main menu prompt to safely exit the program.
-```
